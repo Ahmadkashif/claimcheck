@@ -1,0 +1,41 @@
+{
+ "split": "test",
+ "letters": 42,
+ "claims": 86,
+ "different claims": 79,
+ "health pages": [
+  "diabetestype2",
+  "dietarysupplements",
+  "health-risks",
+  "myths-nutrition-physical-activity",
+  "obesityinchildren",
+  "type-2-diabetes",
+  "types",
+  "weightlosssurgery"
+ ],
+ "health sentences": 1102,
+ "FDA sentences": 89,
+ "methods": {
+  "claimcheck": {
+   "claims flagged": 73,
+   "different claims flagged": 66,
+   "letters with a flag": 38,
+   "health sentences flagged": 3,
+   "FDA sentences flagged": 8
+  },
+  "five phrases": {
+   "claims flagged": 39,
+   "different claims flagged": 34,
+   "letters with a flag": 27,
+   "health sentences flagged": 0,
+   "FDA sentences flagged": 14
+  },
+  "any drug, brand or FDA word": {
+   "claims flagged": 80,
+   "different claims flagged": 73,
+   "letters with a flag": 42,
+   "health sentences flagged": 5,
+   "FDA sentences flagged": 89
+  }
+ }
+}
