@@ -1,0 +1,4 @@
+2026-12-30T20:52:51Z
+6ad2d2fda00970e09bcddd7e879db7afab432b5483ab2602e5da3810456ad41b  rules, read, quotes, study: frozen before any letter from June 2026 on was read
+1dd340b6d49aa2dd3ce613c2c22889336d0b65edd8c22ef798c837f4899edbc5  only quotes.py changed: later letters put the quote and the reason in one paragraph, and the first reader found no quotes. Rules unchanged
+84941f057e4f85ba5f9017ab0abe39f5562de9036bb1f15e525591a6a78a67a5  quotes.py again: the new layout is only looked for in the later letters, and the reason FDA gives is matched more narrowly. Scores the same as the line above. Rules unchanged

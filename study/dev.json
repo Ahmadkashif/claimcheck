@@ -1,0 +1,40 @@
+{
+ "split": "dev",
+ "letters": 79,
+ "claims": 201,
+ "different claims": 183,
+ "health pages": [
+  "choosing-a-safe-successful-weight-loss-program",
+  "diabetesmedicines",
+  "insulin-medicines-treatments",
+  "obesity",
+  "prescription-medications-treat-overweight-obesity",
+  "treatment",
+  "weightcontrol"
+ ],
+ "health sentences": 1317,
+ "FDA sentences": 307,
+ "methods": {
+  "claimcheck": {
+   "claims flagged": 195,
+   "different claims flagged": 177,
+   "letters with a flag": 78,
+   "health sentences flagged": 24,
+   "FDA sentences flagged": 45
+  },
+  "five phrases": {
+   "claims flagged": 132,
+   "different claims flagged": 114,
+   "letters with a flag": 61,
+   "health sentences flagged": 5,
+   "FDA sentences flagged": 64
+  },
+  "any drug, brand or FDA word": {
+   "claims flagged": 195,
+   "different claims flagged": 177,
+   "letters with a flag": 79,
+   "health sentences flagged": 37,
+   "FDA sentences flagged": 307
+  }
+ }
+}

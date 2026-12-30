@@ -1,0 +1,509 @@
+{
+ "read": 121,
+ "rules": {
+  "FDA approved": {
+   "count": 33,
+   "newest": [
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-llc-together-dtg-ii-plc-dba-beyondmd-736485-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/plexusdx-736507-11242026"
+    ]
+   ]
+  },
+  "FDA pharmacy": {
+   "count": 19,
+   "newest": [
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vital-step-llc-dba-vital-step-736521-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trimi-health-dba-trimi-736517-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-ii-llc-dba-team-wellcore-736522-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pomegranate-health-736509-11242026"
+    ]
+   ]
+  },
+  "brand beside the drug": {
+   "count": 9,
+   "newest": [
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zyp-med-736524-11242026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/momentum-health-360-dba-momentum-health-728286-06082026"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/simplerx-715874-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/master-pharmaceuticals-group-715800-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/invigorate-med-spa-715872-09092025"
+    ]
+   ]
+  },
+  "clinically proven": {
+   "count": 29,
+   "newest": [
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trimi-health-dba-trimi-736517-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026"
+    ],
+    [
+     "20261124",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trinity-healthcare-supply-llc-dba-altrx-728236-06082026"
+    ]
+   ]
+  },
+  "custom compounded": {
+   "count": 2,
+   "newest": [
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medclub-dr-jenn-712126-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/elevate-your-wellness-llc-dba-elevated-719811-09092025"
+    ]
+   ]
+  },
+  "generic": {
+   "count": 14,
+   "newest": [
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/strut-health-llc-dba-strut-721448-02202026"
+    ],
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/premium-health-management-inc-dba-premium-health-721474-02202026"
+    ],
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maxlife-technologies-inc-dba-maxlife-721453-02202026"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/simplerx-715874-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/semabio-715866-09092025"
+    ]
+   ]
+  },
+  "ingredient in a brand": {
+   "count": 14,
+   "newest": [
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/roen-health-inc-dba-roenrx-728293-06082026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fitrx-llc-dba-am-rx-728275-06082026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fitish-728280-06082026"
+    ],
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/strut-health-llc-dba-strut-721448-02202026"
+    ],
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/premium-health-management-inc-dba-premium-health-721474-02202026"
+    ]
+   ]
+  },
+  "like a brand": {
+   "count": 4,
+   "newest": [
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lean-rx-inc-dba-skinnyrx-717989-02202026"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ybycmeds-715878-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nuvo-life-health-inc-dba-nuvo-life-health-715794-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/inspireclinic-715799-09092025"
+    ]
+   ]
+  },
+  "made in the U.S.": {
+   "count": 1,
+   "newest": [
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medclub-dr-jenn-712126-09092025"
+    ]
+   ]
+  },
+  "our own medicine": {
+   "count": 3,
+   "newest": [
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/amie-health-inc-dba-amie-728276-06082026"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/julymd-716828-09092025"
+    ],
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/healthon-inc-dba-healthon-719809-09092025"
+    ]
+   ]
+  },
+  "safe and effective": {
+   "count": 1,
+   "newest": [
+    [
+     "20260220",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zeuss-llc-dba-zeuss-717985-02202026"
+    ]
+   ]
+  },
+  "same as a brand": {
+   "count": 1,
+   "newest": [
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/amazing-meds-715506-09092025"
+    ]
+   ]
+  },
+  "same ingredient": {
+   "count": 55,
+   "newest": [
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thrivelab-co-dba-thrivelab-728294-06082026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ready-med-730317-06082026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/public-health-solution-llc-dba-drmedhealth-728278-06082026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nova-vascular-llc-dba-novarx-728290-06082026"
+    ],
+    [
+     "20260608",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nexus-health-solutions-llc-dba-harper-meds-728281-06082026"
+    ]
+   ]
+  },
+  "version of a brand": {
+   "count": 1,
+   "newest": [
+    [
+     "20250909",
+     "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/all-american-wellness-715991-09092025"
+    ]
+   ]
+  }
+ },
+ "quotes": [
+  {
+   "rule": "FDA approved",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/agelessrx-736478-11242026",
+   "text": "sourcing from FDA-approved distributors."
+  },
+  {
+   "rule": "FDA pharmacy",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026",
+   "text": "FDA-registered 503A compounding pharmacies."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trimi-health-dba-trimi-736517-11242026",
+   "text": "Clinically proven weight loss treatments"
+  },
+  {
+   "rule": "same ingredient",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lean-rx-inc-dba-skinnyrx-717989-02202026",
+   "text": "It contains the same active ingredient as FDA-approved medications"
+  },
+  {
+   "rule": "ingredient in a brand",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/strut-health-llc-dba-strut-721448-02202026",
+   "text": "Semaglutide is the active ingredient in the brand medications."
+  },
+  {
+   "rule": "safe and effective",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zeuss-llc-dba-zeuss-717985-02202026",
+   "text": "each batch rigorously tested for efficacy and safety"
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/california-trim-clinic-736487-11242026",
+   "text": "FDA-approved Semaglutide and Tirzepatide"
+  },
+  {
+   "rule": "FDA pharmacy",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vital-step-llc-dba-vital-step-736521-11242026",
+   "text": "FDA approved pharmacies."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/trimi-health-dba-trimi-736517-11242026",
+   "text": "Proven weight loss results"
+  },
+  {
+   "rule": "same ingredient",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/refills-health-llc-dba-refills-health-721475-02202026",
+   "text": "the same active ingredient found in certain FDA approved treatments"
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/plexusdx-736507-11242026",
+   "text": "GLP-1 receptor agonists are FDA-approved weight loss medications available in both branded and compounded formulations."
+  },
+  {
+   "rule": "FDA pharmacy",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eternum-health-llc-dba-blue-haven-rx-736486-11242026",
+   "text": "FDA-licensed 503A Outsourcing Facilities."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026",
+   "text": "Clinically Proven Weight Loss."
+  },
+  {
+   "rule": "same ingredient",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kin-meds-721450-02202026",
+   "text": "Same Active Ingredient as common brands"
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026",
+   "text": "Tirzepatide has been rigorously studied in clinical trials and approved by the FDA."
+  },
+  {
+   "rule": "FDA pharmacy",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/goalmd-736495-11242026",
+   "text": "FDA-registered 503A & 503B pharmacies."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20261124",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026",
+   "text": "Clinically-proven GLP-1 medications"
+  },
+  {
+   "rule": "same ingredient",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/directmedscom-inc-dba-directmeds-716822-09092025",
+   "text": "Compounded semaglutide contains the same active ingredient as branded semaglutide."
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20260608",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/altru-telehealth-llc-dba-altru-telehealth-728274-06082026",
+   "text": "Compounded semaglutide combines the FDA approved active ingredient semaglutide with a body safe vitamin such as B12."
+  },
+  {
+   "rule": "FDA pharmacy",
+   "date": "20260608",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ready-med-730317-06082026",
+   "text": "FDA licensed compounding facility."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260608",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thrivelab-co-dba-thrivelab-728294-06082026",
+   "text": "clinically proven to work"
+  },
+  {
+   "rule": "same ingredient",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/canada-med-stop-716517-09092025",
+   "text": "The same active ingredient in branded weight loss medications."
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lean-rx-inc-dba-skinnyrx-717989-02202026",
+   "text": "It contains the same active ingredient as FDA-approved medications"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260608",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maximus-health-inc-dba-maximus-730095-06082026",
+   "text": "Clinically studied ingredients."
+  },
+  {
+   "rule": "same ingredient",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/matthew-stern-ceo-mystart-health-llc-714755-09092025",
+   "text": "Save with generics that offer the same active ingredients and results."
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/refills-health-llc-dba-refills-health-721475-02202026",
+   "text": "the same active ingredient found in certain FDA approved treatments"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260608",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maximus-health-inc-dba-maximus-730095-06082026",
+   "text": "Proven to lose weight effectively"
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ea-works-limited-liability-company-dba-trust-labs-715798-09092025",
+   "text": "FDA approval: Semaglutide was approved by the U.S. Food and Drug Administration (FDA) in December 2017."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kare-solutions-llc-dba-zappy-717991-02202026",
+   "text": "a proven medication"
+  },
+  {
+   "rule": "FDA approved",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ea-works-limited-liability-company-dba-trust-labs-715798-09092025",
+   "text": "FDA approval: Tirzepatide was approved by the U.S. Food and Drug Administration (FDA) in 2022."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/peaks-curative-llc-dba-peaks-721817-02202026",
+   "text": "Clinically proven to aid in significant weight loss in overweight adults."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pharmazee-721473-02202026",
+   "text": "clinically proven medications"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pharmazee-721473-02202026",
+   "text": "proven prescription medications"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/good-girl-llc-dba-goodgirlrx-721449-02202026",
+   "text": "Clinically proven GLP-1 results"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-aesthetics-dba-fifty-410-721481-02202026",
+   "text": "clinically proven ingredients"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20260220",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zeuss-llc-dba-zeuss-717985-02202026",
+   "text": "Proven Weight Loss"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ivisitdoc-inc-dba-ivisitdoc-716826-09092025",
+   "text": "Clinically Validated Ingredients"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/hcg-institute-716512-09092025",
+   "text": "Clinically proven to reduce appetite, lower food cravings, improve food intake regulation and glycemic control."
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mane-steel-llc-dba-mane-steel-716455-09092025",
+   "text": "Clinically Proven Weight Loss"
+  },
+  {
+   "rule": "clinically proven",
+   "date": "20250909",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mane-steel-llc-dba-mane-steel-716455-09092025",
+   "text": "Clinically proven GLP-1 therapy to suppress appetite, regulate blood sugar, and accelerate fat loss—trusted by medical professionals worldwide."
+  }
+ ]
+}
